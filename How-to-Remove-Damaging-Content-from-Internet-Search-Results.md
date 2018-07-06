@@ -2,7 +2,7 @@ Established in 2012, the Digital Identity Group is firm that specializes in clea
 
 Many business owners are at risk of having their name tarnished online. Websites such as Ripoff Report prey on small businesses who are struck by fake reviews or outright slander. Luckily there is a solution. The Digital Identity Group has a proven method to not only remove the damaging content but prevent it from coming back. Visit, [DigitalIdentityGroup](http://www.digitaljournal.com/pr/3772078) for more details. 
 
-If you have a Ripoff Report on the first pages of Google then there is little you can do to bury it. SEO companies will post positive content in an attempt to bury the report. Unfortunately, the results are often disappointing and temporary. The Digital Identity Group was created by reputation experts who specialize in actual removal of the content, not just burying it. Visit, (kw1+url1) for more details.
+If you have a Ripoff Report on the first pages of Google then there is little you can do to bury it. SEO companies will post positive content in an attempt to bury the report. Unfortunately, the results are often disappointing and temporary. The Digital Identity Group was created by reputation experts who specialize in actual removal of the content, not just burying it.
 
 The only lasting solution to false or damaging content is of course to have it removed or delisted from Google search results. This process is has been used successfully in over 1500 cases by the Digital Identity Group. Their success rate in removing qualifying content is nearly 100%. 
 
